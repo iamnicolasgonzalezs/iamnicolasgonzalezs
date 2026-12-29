@@ -19,6 +19,8 @@ PRIVACY = "" if PRIVATE else ", privacy: PUBLIC"
 
 COLS = 61          # ancho en caracteres de la columna derecha
 CHAR = 8.8         # ancho de cada caracter en px
+ART_CHAR = 4.0     # ancho y alto de cada caracter del retrato: juntos conservan
+ART_LINE = 7.5     # la proporcion de la foto original
 THEMES = {
     "dark": dict(bg="#161b22", text="#c9d1d9", key="#ffa657", value="#a5d6ff",
                  dots="#616e7f", add="#3fb950", rem="#f85149"),
@@ -145,13 +147,14 @@ def render(mode, rows):
            + "".join(f".{k}{{fill:{v}}}" for k, v in colors.items() if k != "bg") + "</style>",
            f'<rect width="985" height="{height}" rx="15" fill="{colors["bg"]}"/>']
     # textLength fija el ancho: se ve igual aunque el visitante no tenga Consolas
+    art_top = (height - len(art) * ART_LINE) / 2 + 6
     for i, line in enumerate(art):
         body = line.rstrip()
         lead = len(body) - len(body.lstrip())
         body = body.strip()
         if body:
-            out.append(f'<text class="text" font-size="10" x="{15 + lead * 5.5:.1f}" y="{24 + i * 11.8:.1f}" '
-                       f'textLength="{len(body) * 5.5:.1f}">{escape(body)}</text>')
+            out.append(f'<text class="text" font-size="7.3" x="{15 + lead * ART_CHAR:.1f}" y="{art_top + i * ART_LINE:.1f}" '
+                       f'textLength="{len(body) * ART_CHAR:.1f}">{escape(body)}</text>')
     top = (height - (len(rows) - 1) * 21.5) / 2 + 5
     for i, row in enumerate(rows):
         if row:

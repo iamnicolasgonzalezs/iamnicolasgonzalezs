@@ -1,48 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="985" height="540" viewBox="0 0 985 540">
 <style>text{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;white-space:pre}.text{fill:#c9d1d9}.key{fill:#ffa657}.value{fill:#a5d6ff}.dots{fill:#616e7f}.add{fill:#3fb950}.rem{fill:#f85149}</style>
 <rect width="985" height="540" rx="15" fill="#161b22"/>
-<text class="text" font-size="10" x="180.0" y="35.8" textLength="71.5">=++=;~~~~;~;:</text>
-<text class="text" font-size="10" x="163.5" y="47.6" textLength="121.0">=+x*++;~~==~~;~:;:&#x27;.:~</text>
-<text class="text" font-size="10" x="152.5" y="59.4" textLength="143.0">;+**==+===~==~:~;;;::.&#x27;;.:</text>
-<text class="text" font-size="10" x="141.5" y="71.2" textLength="165.0">*++++*===+===~;~~;;;::&#x27;.~.....</text>
-<text class="text" font-size="10" x="136.0" y="83.0" textLength="181.5">xxxx+xxxxx+=+=~;~~;~;::&#x27;:~.......</text>
-<text class="text" font-size="10" x="70.0" y="94.8" textLength="258.5">xx*++**xaox*++o*+**x**==+=~;;;;::::.=.........:</text>
-<text class="text" font-size="10" x="59.0" y="106.6" textLength="275.0">x~.........:+*x+&#x27;::~~;~=++=~~~;;::::.~:...........</text>
-<text class="text" font-size="10" x="48.0" y="118.4" textLength="286.0">a+..............;++:..&#x27;.....&#x27;:;~;;:&#x27;&#x27;.:~............</text>
-<text class="text" font-size="10" x="48.0" y="130.2" textLength="291.5">;.............;++*oh+....::..&#x27;..&#x27;&#x27;&#x27;&#x27;::~..............</text>
-<text class="text" font-size="10" x="42.5" y="142.0" textLength="302.5">*.............=xakbdddba~.............;...............:</text>
-<text class="text" font-size="10" x="42.5" y="153.8" textLength="302.5">=............=kdmmwww##%wmbx~:..........&#x27;..............</text>
-<text class="text" font-size="10" x="42.5" y="165.6" textLength="302.5">~...........*w%%%@@@@%#wwmmbhx+~:......................</text>
-<text class="text" font-size="10" x="64.5" y="177.4" textLength="280.5">........*+xhw@@@#k+...&#x27;=x*+;....&#x27;&#x27;&#x27;................</text>
-<text class="text" font-size="10" x="92.0" y="189.2" textLength="253.0">~:=kkx=ow@#bxxbdw@%mdbkh...&#x27;;;;:..............</text>
-<text class="text" font-size="10" x="75.5" y="201.0" textLength="269.5">&#x27;x&#x27;:.xkm#w;.xx=+.bdddkda+o=**~~;;;:..............</text>
-<text class="text" font-size="10" x="75.5" y="212.8" textLength="269.5">*+.::.:+adh@%+.+=akmbbk++x+dbax++=;.......~xx*:..</text>
-<text class="text" font-size="10" x="75.5" y="224.6" textLength="264.0">*+.~;.adhk@@h=.owbmw##ww@ka@bao+=;;......&#x27;=;&#x27;.;~</text>
-<text class="text" font-size="10" x="81.0" y="236.4" textLength="258.5">a.:.:##w@%kh*&#x27;.#@%##%@@@*m#kx*+~~~:.......xh..d</text>
-<text class="text" font-size="10" x="81.0" y="248.2" textLength="258.5">aa;.o@%@@mhddb:a%@@@@@@da@da*++~;~:....;..:k*=k</text>
-<text class="text" font-size="10" x="81.0" y="260.0" textLength="258.5">;x+;+wmbd~.:+b~:ddkkbbddwbho+~=~;;&#x27;...;;.:*b*:~</text>
-<text class="text" font-size="10" x="114.0" y="271.8" textLength="220.0">%wwwwwbkb#@@%wmbkbax**++~;:&#x27;.....=~:ax.&#x27;</text>
-<text class="text" font-size="10" x="114.0" y="283.6" textLength="214.5">@%@@@@@%##ww@%#wdkaaoo*+~:::....;h*=*:.</text>
-<text class="text" font-size="10" x="114.0" y="295.4" textLength="209.0">@wbbhohdmdwddwmdbkooax*=~::.....*x+:..</text>
-<text class="text" font-size="10" x="114.0" y="307.2" textLength="203.5">@okwdddhoomwkdmdhax*ox++~:...........</text>
-<text class="text" font-size="10" x="119.5" y="319.0" textLength="192.5">@wkkkhkbmwmdmda*x+*o*==;...........</text>
-<text class="text" font-size="10" x="119.5" y="330.8" textLength="192.5">@mkbbbmwbaokbao**x*x=;:............</text>
-<text class="text" font-size="10" x="125.0" y="342.6" textLength="187.0">%@@@@@#mbbddhax**=;&#x27;..............</text>
-<text class="text" font-size="10" x="125.0" y="354.4" textLength="187.0">@@@%%###mddh**+;:.................</text>
-<text class="text" font-size="10" x="130.5" y="366.2" textLength="181.5">#wmdkhha*=:...............::&#x27;....</text>
-<text class="text" font-size="10" x="141.5" y="378.0" textLength="170.5">:=&#x27;&#x27;..................&#x27;;~;:&#x27;...</text>
-<text class="text" font-size="10" x="163.5" y="389.8" textLength="154.0">=..............&#x27;&#x27;;=~~=~&#x27;....</text>
-<text class="text" font-size="10" x="163.5" y="401.6" textLength="176.0">mw::::&#x27;.&#x27;..&#x27;.:;~==+++=~:&#x27;.....~~</text>
-<text class="text" font-size="10" x="163.5" y="413.4" textLength="192.5">h@a*o*+==~;;=~~+xxx**+=~&#x27;.::~;:~..:</text>
-<text class="text" font-size="10" x="152.5" y="425.2" textLength="220.0">:.*@wkhaxxx*++=*xoooox**+~::==*aa=.....~</text>
-<text class="text" font-size="10" x="125.0" y="437.0" textLength="264.0">~;.....*%wmbbkhaoxxxaahhooxxx*+;=xhko&#x27;........:~</text>
-<text class="text" font-size="10" x="97.5" y="448.8" textLength="302.5">~~:.........d#mwmddbkkaahhkbhoxoxox+*abh;.............&#x27;</text>
-<text class="text" font-size="10" x="75.5" y="460.6" textLength="324.5">;:..............d@kmwdkhhaahbbbkaaoooahkbh~................</text>
-<text class="text" font-size="10" x="59.0" y="472.4" textLength="341.0">...................=@#bwwmdkkkbdmdhx*kmmmbx...................</text>
-<text class="text" font-size="10" x="42.5" y="484.2" textLength="357.5">.......................h@%w##mdmdmwwddmwwdo:.....................</text>
-<text class="text" font-size="10" x="31.5" y="496.0" textLength="368.5">..........................xw%@@@@@@@@#mbh+.........................</text>
-<text class="text" font-size="10" x="26.0" y="507.8" textLength="374.0">..............................;+***+=:..............................</text>
-<text class="text" font-size="10" x="15.0" y="519.6" textLength="385.0">......................................................................</text>
+<text class="text" font-size="7.3" x="195.0" y="58.5" textLength="52.0">~;!!~~,,,,~&#x27;~</text>
+<text class="text" font-size="7.3" x="183.0" y="66.0" textLength="88.0">;vzc+!;&#x27;~~*;;~~~,~:&#x27;::</text>
+<text class="text" font-size="7.3" x="171.0" y="73.5" textLength="124.0">!?xe++??~~*!,+~~~;:~~,,~:&#x27;:&#x27;.!:</text>
+<text class="text" font-size="7.3" x="159.0" y="81.0" textLength="144.0">,*vuvc!+c*!!~~~~?~;~:~~~:,,:::..!:.&#x27;</text>
+<text class="text" font-size="7.3" x="151.0" y="88.5" textLength="160.0">*~;!*?cc,;***+=+~!~;;,,;,:~,,,&#x27;,..+.....</text>
+<text class="text" font-size="7.3" x="147.0" y="96.0" textLength="172.0">ov+?zv??c!c*++~!;;;~,,+;~~~,,:,.:.~;.......</text>
+<text class="text" font-size="7.3" x="143.0" y="103.5" textLength="184.0">uzcuoc*kovuzvz+***=~;~~;~~~!~:~::,.c..........</text>
+<text class="text" font-size="7.3" x="79.0" y="111.0" textLength="256.0">oXKUbUOmXa    *ezvxa?=v??vx*zc~;;++~;:~~~~~,,::&#x27;,.*~............</text>
+<text class="text" font-size="7.3" x="71.0" y="118.5" textLength="268.0">Ev~.......&#x27;*zhmmz,:~cv+*?z?xvcz++?;=!,~~;,~,~:,:::&#x27;:+..............</text>
+<text class="text" font-size="7.3" x="59.0" y="126.0" textLength="284.0">#c................~coo~.....:.&#x27;&#x27;:~!=c+;~~~~,,~:&#x27;,::::.z................</text>
+<text class="text" font-size="7.3" x="51.0" y="133.5" textLength="296.0">#X.....................*z?,............&#x27;.~,~~~,,::&#x27;:&#x27;:.+~.................</text>
+<text class="text" font-size="7.3" x="47.0" y="141.0" textLength="304.0">N?........................~c*...............&#x27;:&#x27;:,:.:&#x27;~.~=...................</text>
+<text class="text" font-size="7.3" x="47.0" y="148.5" textLength="308.0">x....................:;+vuoEqo,.................&#x27;.:&#x27;:~:=.&#x27;...................</text>
+<text class="text" font-size="7.3" x="47.0" y="156.0" textLength="312.0">....................*?uk#N$QQ&amp;&amp;Mk:..................&#x27;&#x27;;...&#x27;&#x27;.................=</text>
+<text class="text" font-size="7.3" x="43.0" y="163.5" textLength="316.0">o...................?E#0Q&amp;&amp;@@&amp;&amp;&amp;@@@No!............&#x27;&#x27;.&#x27;&#x27;.&#x27;.&#x27;::.................~</text>
+<text class="text" font-size="7.3" x="43.0" y="171.0" textLength="316.0">s..................uM&amp;@@@@@@@@@@@@@@@@&amp;bz;,&#x27;.............&#x27;&#x27;...................&#x27;</text>
+<text class="text" font-size="7.3" x="47.0" y="178.5" textLength="312.0">:................q@@@@@@@@@@@@@@@@@@&amp;&amp;Npoz+!~,................................</text>
+<text class="text" font-size="7.3" x="59.0" y="186.0" textLength="300.0">.............+xcq0&amp;@@@@@@@&amp;u*.......;!~&#x27;...................................</text>
+<text class="text" font-size="7.3" x="99.0" y="193.5" textLength="260.0">...*~~&#x27;,+O@@@@@@Uv+:~+voX#qUpaevv.....&#x27;:,::......................</text>
+<text class="text" font-size="7.3" x="87.0" y="201.0" textLength="272.0">,~:,.~m&amp;Mqv+?u@@@mz*,+Q&amp;&amp;@@@@@&amp;&amp;&amp;uOM&#x27;......::,,~....................</text>
+<text class="text" font-size="7.3" x="75.0" y="208.5" textLength="284.0">..u;.&#x27;&#x27;.+QX@@@M*.:.z:~?..UmwamN?Muhv~X.*v~::,:&#x27;........................</text>
+<text class="text" font-size="7.3" x="75.0" y="216.0" textLength="284.0">.!p......~.?Xs@u:QQx~....uUb@Op&amp;@#:.&#x27;z.uumucc+?c+;,:...........!=;.....</text>
+<text class="text" font-size="7.3" x="79.0" y="223.5" textLength="276.0">vc.:&#x27;....z?oEQe@@@;..:v,vKE$&amp;Q#zcvuN~~@MMOeu+;*~:&#x27;..........upuvv*~..</text>
+<text class="text" font-size="7.3" x="79.0" y="231.0" textLength="276.0">!e.......&amp;O0E#@@&amp;x,...0&amp;#Q&amp;@@@@@@@@@,z@&amp;Nwou*!;,:,.........~,.....~c.</text>
+<text class="text" font-size="7.3" x="79.0" y="238.5" textLength="276.0">&#x27;O......b@@@@@@Qpv....u@@@@@@@@@@@@@.Q@0Nuc?!~~,,,........,..~qh:.,&amp;*</text>
+<text class="text" font-size="7.3" x="83.0" y="246.0" textLength="268.0">ov.....@@@@@@@NO0v*&#x27;.:@@@@@@@@@@@@U.@@NXv=*!~,,,,&#x27;.........&#x27;=m$~.+@</text>
+<text class="text" font-size="7.3" x="83.0" y="253.5" textLength="268.0">.&amp;o&#x27;..,@@@@@@&amp;?ohp$O&#x27;.?&amp;@@@@@@@@@O,@@0Ozc!~!,:&#x27;:,&#x27;......*....,M0.##</text>
+<text class="text" font-size="7.3" x="83.0" y="261.0" textLength="268.0">.:c~,:,Q0O#Qw:....,p*..ohuoEbONON0@&amp;mmev?&#x27;,~,:::&#x27;......=*..,sv@K.c:</text>
+<text class="text" font-size="7.3" x="115.0" y="268.5" textLength="232.0">@&amp;QN@McOEus+vv&amp;@@@&amp;O#bUE##eu?v+!*:;:::&#x27;.&#x27;........,~;XOx..:</text>
+<text class="text" font-size="7.3" x="115.0" y="276.0" textLength="228.0">@@@@@@@@@&amp;&amp;&amp;&amp;@@@@@@@@@&amp;$Ubhov+?+=!~::.&#x27;&#x27;.......:ku..cu?&#x27;.</text>
+<text class="text" font-size="7.3" x="119.0" y="283.5" textLength="220.0">@@@@@@@@@@@&amp;&amp;&amp;&amp;Q&amp;@@@&amp;@&amp;M#uxuucu=**,&#x27;.&#x27;&#x27;.......!X=v!u*..</text>
+<text class="text" font-size="7.3" x="119.0" y="291.0" textLength="216.0">@@@@@@00&amp;&amp;@@@@&amp;&amp;UQ@&amp;Q&amp;NOEUvvEuc+!,~&#x27;.:.......~EOsu&#x27;...</text>
+<text class="text" font-size="7.3" x="119.0" y="298.5" textLength="212.0">@Q&#x27;~:&#x27;...:~!!cO&amp;Oe$Q&amp;%$XXz!zvvvc~=,:&#x27;&#x27;........:......</text>
+<text class="text" font-size="7.3" x="119.0" y="306.0" textLength="208.0">@q#@@@@@@@#peEN@0N#Q&amp;N#czoc;zu+*;!::&#x27;...............</text>
+<text class="text" font-size="7.3" x="119.0" y="313.5" textLength="208.0">@@@$bKUEu=exXQQ&amp;0QM&amp;Qoc!v=~cvvc~~~~.................</text>
+<text class="text" font-size="7.3" x="123.0" y="321.0" textLength="200.0">@@Qv*vc+sUQ&amp;%woupQ%uu!=;++~zc;~,,&#x27;................</text>
+<text class="text" font-size="7.3" x="127.0" y="328.5" textLength="196.0">&amp;@@@@@@@@@QKuvu#Opooc++v?+?!::...................</text>
+<text class="text" font-size="7.3" x="127.0" y="336.0" textLength="196.0">@@@@@@@@@@@@$Q0Q&amp;Obxz?*+!,,.&#x27;....................</text>
+<text class="text" font-size="7.3" x="131.0" y="343.5" textLength="192.0">@@@@@@@@@@@&amp;&amp;&amp;QNe?cv;~&#x27;:........................</text>
+<text class="text" font-size="7.3" x="135.0" y="351.0" textLength="192.0">@@@@@@Q&amp;&amp;&amp;QmEo=;,&#x27;&#x27;....................&#x27;&#x27;&#x27;.....*</text>
+<text class="text" font-size="7.3" x="139.0" y="358.5" textLength="188.0">&amp;0N0NEu?v;:........................:::::......;</text>
+<text class="text" font-size="7.3" x="147.0" y="366.0" textLength="180.0">.,&#x27;............................&#x27;&#x27;,~~,::......</text>
+<text class="text" font-size="7.3" x="163.0" y="373.5" textLength="164.0">..........................:,~~;,;~:......</text>
+<text class="text" font-size="7.3" x="171.0" y="381.0" textLength="168.0">0;...................&#x27;&#x27;:;!*;**!~:........;</text>
+<text class="text" font-size="7.3" x="171.0" y="388.5" textLength="180.0">@@!~,...............&#x27;~;!;*=v?!*~,&#x27;&#x27;........~~</text>
+<text class="text" font-size="7.3" x="171.0" y="396.0" textLength="192.0">&amp;@Q!=vc+;,,:&#x27;&#x27;...&#x27;:&#x27;,,++cvc?c?+;~:...&#x27;&#x27;&#x27;:~......</text>
+<text class="text" font-size="7.3" x="171.0" y="403.5" textLength="208.0">m@@&amp;euoc;+~!~,:,~~,~*vuuuzxv?++!;:&#x27;.&#x27;~~!?c*xu;.....,</text>
+<text class="text" font-size="7.3" x="151.0" y="411.0" textLength="240.0">&#x27;....z@@@QOOUoszz+=!;,~=suusssuxvv??*~~&#x27;&#x27;;+cvxENu.........~=</text>
+<text class="text" font-size="7.3" x="131.0" y="418.5" textLength="272.0">~,........o@@@@QNNOUEuv??++vzooXhKuouzzvv?=!,;vuoK$N;.............:!</text>
+<text class="text" font-size="7.3" x="111.0" y="426.0" textLength="304.0">!~&#x27;............@@@@@@&amp;QQN#pXauxkowKmONXuzuxzxuzv++=uN&amp;0+..................:!</text>
+<text class="text" font-size="7.3" x="91.0" y="433.5" textLength="324.0">;~:&#x27;................@@&amp;@@&amp;&amp;0QO#ppeuuoXmm#NKxozxxxoousveN&amp;Qv......................</text>
+<text class="text" font-size="7.3" x="79.0" y="441.0" textLength="336.0">,&#x27;.....................@@@0@@@&amp;NmEwuxohm%0$$OXkooehhUw#NQ&amp;O!........................</text>
+<text class="text" font-size="7.3" x="63.0" y="448.5" textLength="352.0">&#x27;..........................s@@&amp;Q@@@&amp;QMOwU#mMQ&amp;&amp;QNeuoomN0&amp;@&amp;Qx...........................</text>
+<text class="text" font-size="7.3" x="51.0" y="456.0" textLength="364.0">...............................&amp;@@@&amp;@@@@&amp;N0QN&amp;&amp;&amp;@&amp;M#okoQ@@@$u:.............................</text>
+<text class="text" font-size="7.3" x="39.0" y="463.5" textLength="376.0">...................................@@@@@@@@@@@@@@@@@@&amp;&amp;@@@&amp;U=.................................</text>
+<text class="text" font-size="7.3" x="35.0" y="471.0" textLength="380.0">............&#x27;........................u&amp;@@@@@@@@@@@@@@@&amp;MXc................................&#x27;....</text>
+<text class="text" font-size="7.3" x="27.0" y="478.5" textLength="388.0">............&#x27;......&#x27;.&#x27;..&#x27;.................~?um####puv!&#x27;...................&#x27;.................&#x27;&#x27;...</text>
+<text class="text" font-size="7.3" x="23.0" y="486.0" textLength="392.0">.......&#x27;....&#x27;....&#x27;..&#x27;&#x27;&#x27;&#x27;&#x27;.................................................&#x27;..............&#x27;...:&#x27;...</text>
+<text class="text" font-size="7.3" x="15.0" y="493.5" textLength="400.0">........&#x27;....&#x27;.....&#x27;.&#x27;&#x27;.&#x27;&#x27;&#x27;................................................&#x27;..............&#x27;..&#x27;.:....</text>
 <text xml:space="preserve" font-size="16" x="430" y="49.2" textLength="536.8"><tspan class="text">nicolas@gonzalez --------------------------------------------</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="70.8" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">OS</tspan><tspan class="text">:</tspan><tspan class="dots"> ................................. </tspan><tspan class="value">Windows, Linux, macOS</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="92.2" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Uptime</tspan><tspan class="text">:</tspan><tspan class="dots"> ......................... </tspan><tspan class="value">1 year, 3 months, 11 days</tspan></text>
@@ -51,7 +68,7 @@
 <text xml:space="preserve" font-size="16" x="430" y="156.8" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Education</tspan><tspan class="text">:</tspan><tspan class="dots"> .................... </tspan><tspan class="value">Software Engineering Degree</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="199.8" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Languages.Coding</tspan><tspan class="text">:</tspan><tspan class="dots"> .... </tspan><tspan class="value">Python, JavaScript, TypeScript, Java</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="221.2" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Languages.Markup</tspan><tspan class="text">:</tspan><tspan class="dots"> .................... </tspan><tspan class="value">HTML, CSS, SQL, JSON</tspan></text>
-<text xml:space="preserve" font-size="16" x="430" y="242.8" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">:</tspan><tspan class="dots"> ................................... </tspan><tspan class="value">Spanish</tspan></text>
+<text xml:space="preserve" font-size="16" x="430" y="242.8" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Languages.Real</tspan><tspan class="text">:</tspan><tspan class="dots"> ..................... </tspan><tspan class="value">Spanish, English (B2)</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="285.8" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Hobbies.Play</tspan><tspan class="text">:</tspan><tspan class="dots"> ................ </tspan><tspan class="value">Video Games, Music, Studying</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="307.2" textLength="536.8"><tspan class="dots">. </tspan><tspan class="key">Hobbies.Watch</tspan><tspan class="text">:</tspan><tspan class="dots"> ...................... </tspan><tspan class="value">Anime, Movies, Series</tspan></text>
 <text xml:space="preserve" font-size="16" x="430" y="350.2" textLength="536.8"><tspan class="text">- Contact ---------------------------------------------------</tspan></text>
